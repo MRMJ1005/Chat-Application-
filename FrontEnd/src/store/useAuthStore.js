@@ -1,7 +1,6 @@
 import {create} from "zustand"
 import { axiosInstance } from "../lib/axios"
 import toast from "react-hot-toast"
-import { connect, disconnect } from "mongoose";
 import {io} from "socket.io-client"
 
 
